@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f2f4f7;
+}
+
+
+.container {
+    min-height: 100vh;
+    padding-top: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+
+
+.box1 {
+    width: 550px;
+    padding-top: 60px;
+}
+
+.fb-logo {
+    width: 300px;
+    display: block;
+}
+
+.p {
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+
+
+.box2 {
+    width: 420px;
+
+    background-color: #ffffff;
+
+    border-radius: 8px;
+
+    padding: 20px;
+
+    box-shadow:
+        rgba(0, 0, 0, 0.24)
+        0px 3px 8px;
+}
+
+
+
+.email,
+.password {
+    position: relative;
+}
+
+input {
+    width: 100%;
+    height: 50px;
+
+    font-size: 17px;
+
+    padding: 0 45px 0 10px;
+
+    border: 1px solid #dddfe2;
+
+    border-radius: 8px;
+
+    margin-bottom: 15px;
+
+    outline: none;
+}
+
+input:hover {
+    border-color: #3169d2;
+}
+
+input:focus {
+    border-color: #0866ff;
+}
+
+
+
+#togglePassword {
+    position: absolute;
+
+    right: 12px;
+    top: 25px;
+
+    transform: translateY(-50%);
+
+    cursor: pointer;
+
+    color: #65676b;
+}
+
+#togglePassword:hover {
+    color: #1877f2;
+}
+
+
+
+.btn {
+    width: 100%;
+    height: 50px;
+
+    background-color: #0866ff;
+
+    color: #ffffff;
+
+    font-size: 19px;
+    font-weight: bold;
+
+    border: none;
+
+    border-radius: 5px;
+
+    margin-bottom: 15px;
+
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #075bd3;
+}
+
+
+
+.forgot-password {
+    text-align: center;
+
+    color: #327dff;
+
+    margin-bottom: 15px;
+
+    cursor: pointer;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+
+
+hr {
+    border: none;
+
+    border-top: 1px solid #dddfe2;
+
+    margin-bottom: 15px;
+}
+
+
+
+.create-btn {
+    display: block;
+
+    width: 200px;
+    height: 50px;
+
+    margin: 0 auto;
+
+    background-color: #42b72a;
+
+    color: #ffffff;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+}
+
+
+.box2 a {
+    text-decoration: none;
+}
+
+
+.create-btn:hover {
+    background-color: #36a420;
+}
+
+
+
+.bio {
+    margin-top: 30px;
+
+    text-align: center;
+
+    font-size: 14px;
+}
+
+.bio span {
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.bio span:hover {
+    text-decoration: underline;
+}
+
+
+
+.footer {
+    width: 100%;
+
+    margin-top: 100px;
+
+    background-color: #ffffff;
+
+    padding: 20px 100px 40px;
+
+    color: rgb(139, 139, 139);
+
+    font-size: 12px;
+}
+
+#hr {
+    margin-top: 20px;
+}
+
+.footer-list > a {
+    word-spacing: 12px;
+
+    line-height: 1.5;
+
+    cursor: pointer;
+}
+
+.footer-list > a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+@media (max-width: 900px) {
+
+    .container {
+        padding: 30px 20px;
+
+        gap: 30px;
+    }
+
+    .box1 {
+        width: 100%;
+
+        text-align: center;
+
+        padding-top: 20px;
+    }
+
+    .fb-logo {
+        margin: 0 auto;
+    }
+
+    .p {
+        font-size: 22px;
+    }
+
+    .box2 {
+        width: 420px;
+        max-width: 100%;
+    }
+
+    .footer {
+        margin-top: 50px;
+
+        padding: 20px;
+    }
+}
+

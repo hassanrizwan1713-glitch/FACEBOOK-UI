@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="fb">
+
+
+    <div class="fb-nav">
+
+        <div class="nav-left">
+
+            <div class="fb-logo">
+                <i class="fa-brands fa-facebook-f"></i>
+            </div>
+
+            <div class="search-pill">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Search Facebook</span>
+            </div>
+
+        </div>
+
+
+        <div class="nav-center">
+
+            <div class="nav-tab active">
+                <i class="fa-solid fa-house"></i>
+            </div>
+
+            <div class="nav-tab">
+                <i class="fa-solid fa-circle-play"></i>
+            </div>
+
+            <div class="nav-tab">
+                <i class="fa-solid fa-users-line"></i>
+            </div>
+
+            <div class="nav-tab">
+                <i class="fa-solid fa-gamepad"></i>
+            </div>
+
+        </div>
+
+
+        <div class="nav-right">
+
+            <div class="r-btn">
+                <i class="fa-solid fa-table-cells"></i>
+            </div>
+
+            <div class="r-btn">
+                <i class="fa-brands fa-facebook-messenger"></i>
+                <span class="badge">2</span>
+            </div>
+
+            <div class="r-btn">
+                <i class="fa-solid fa-bell"></i>
+                <span class="badge">16</span>
+            </div>
+
+            <div class="prof-pic">
+                <img src="hassan.png" alt="Profile">
+            </div>
+
+            <div
+                class="r-btn"
+                onclick="logoutHandler()"
+                title="Logout">
+
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= BODY ================= -->
+
+    <div class="fb-body">
+
+
+        <!-- ================= SIDEBAR ================= -->
+
+        <div class="sidebar">
+
+            <div class="s-item user-profile">
+
+                <div class="s-av">
+                    <img src="hassan.png" alt="Profile">
+                </div>
+
+                <span id="sidebarUserName">
+                    Hassan Rizwan
+                </span>
+
+            </div>
+
+
+            <div class="s-item">
+                <div class="s-icon meta-icon">🤖</div>
+                <span>Meta AI</span>
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon friends-icon">
+                    <i class="fa-solid fa-user-group"></i>
+                </div>
+
+                <span>Friends</span>
+
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon dashboard-icon">
+                    <i class="fa-solid fa-square-poll-vertical"></i>
+                </div>
+
+                <span>Dashboard</span>
+
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon memories-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <span>Memories</span>
+
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon saved-icon">
+                    <i class="fa-solid fa-bookmark"></i>
+                </div>
+
+                <span>Saved</span>
+
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon groups-icon">
+                    <i class="fa-solid fa-users-rectangle"></i>
+                </div>
+
+                <span>Groups</span>
+
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon reels-icon">
+                    <i class="fa-solid fa-camera"></i>
+                </div>
+
+                <span>Reels</span>
+
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon feeds-icon">
+                    <i class="fa-solid fa-user-clock"></i>
+                </div>
+
+                <span>Feeds</span>
+
+            </div>
+
+
+            <div class="s-item">
+
+                <div class="s-icon events-icon">
+                    <i class="fa-solid fa-calendar-plus"></i>
+                </div>
+
+                <span>Events</span>
+
+            </div>
+
+
+            <div class="s-item" onclick="seeMoreHandler()">
+
+                <div class="s-icon">
+                    <i class="fa-solid fa-angle-down"></i>
+                </div>
+
+                <span>See more</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FEED ================= -->
+
+        <div class="feed">
+
+
+            <!-- CREATE POST -->
+
+            <div class="card create-card">
+
+                <div class="create-box">
+
+                    <div class="create-title">
+                        Create post
+                    </div>
+
+                    <div class="cp-row">
+
+                        <div class="prof-pic small-profile">
+                            <img src="hassan.png" alt="Profile">
+                        </div>
+
+                        <div
+                            class="post-input"
+                            onclick="openPostBox()">
+
+                            What's on your mind,
+                            <span id="postUserName">Hassan</span>?
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="cp-actions">
+
+                        <div
+                            class="cp-btn"
+                            onclick="openPostBox()">
+
+                            <i class="fa-solid fa-video video-icon"></i>
+                            <span>Live video</span>
+
+                        </div>
+
+
+                        <div
+                            class="cp-btn"
+                            onclick="openPostBox()">
+
+                            <i class="fa-solid fa-images photo-icon"></i>
+                            <span>Photo/video</span>
+
+                        </div>
+
+
+                        <div
+                            class="cp-btn"
+                            onclick="openPostBox()">
+
+                            <i class="fa-regular fa-face-smile smile-icon"></i>
+                            <span>Feeling</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- POST CREATION BOX -->
+
+            <div
+                class="card post-form-card"
+                id="postFormCard">
+
+                <div class="post-form">
+
+                    <div class="form-header">
+
+                        <h3>Create post</h3>
+
+                        <button
+                            type="button"
+                            class="close-btn"
+                            onclick="closePostBox()">
+
+                            <i class="fa-solid fa-xmark"></i>
+
+                        </button>
+
+                    </div>
+
+
+                    <hr>
+
+
+                    <div class="form-user">
+
+                        <div class="post-av user-post-avatar">
+                            HR
+                        </div>
+
+                        <div>
+
+                            <div
+                                class="form-user-name"
+                                id="formUserName">
+                                Hassan Rizwan
+                            </div>
+
+                            <div class="privacy">
+                                <i class="fa-solid fa-earth-americas"></i>
+                                Public
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <textarea
+                        id="postText"
+                        placeholder="What's on your mind?"
+                        maxlength="1000"></textarea>
+
+
+                    <div class="character-count">
+                        <span id="characterCount">0</span>/1000
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="post-submit-btn"
+                        onclick="createPost()">
+
+                        Post
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- DYNAMIC POSTS -->
+
+            <div id="postsContainer"></div>
+
+
+            <!-- DEFAULT DEMO POST -->
+
+            <div class="card demo-post">
+
+                <div class="post-header">
+
+                    <div class="post-av demo-avatar">
+                        SA
+                    </div>
+
+                    <div class="post-user-info">
+
+                        <div class="post-name">
+                            Shahzada Abdullah
+                        </div>
+
+                        <div class="post-time">
+                            May 11 at 11:43 PM
+                            ·
+                            <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="post-icons">
+
+                        <div class="icon-btn">
+                            <i class="fa-solid fa-ellipsis"></i>
+                        </div>
+
+                        <div class="icon-btn">
+                            <i class="fa-solid fa-xmark"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="post-text">
+
+                    <div class="music-line">
+                        🎵 Six Days · DJ Shadow
+                    </div>
+
+                    Interdivisional 2k26
+                    <br>
+                    At Mirpurkhaas..
+                    <br><br>
+
+                    <span class="hashtag">
+                        #fencing
+                    </span>
+
+                    &nbsp;
+
+                    <span class="hashtag">
+                        #foryoupage
+                    </span>
+
+                </div>
+
+
+                <div class="post-img">
+                    🤺
+                </div>
+
+
+                <div class="post-stats">
+
+                    <span>👍 ❤️ 24</span>
+
+                    <span>3 comments</span>
+
+                </div>
+
+
+                <div class="post-footer">
+
+                    <div class="pf-btn">
+                        <i class="fa-regular fa-thumbs-up"></i>
+                        <span>Like</span>
+                    </div>
+
+                    <div class="pf-btn">
+                        <i class="fa-regular fa-comment"></i>
+                        <span>Comment</span>
+                    </div>
+
+                    <div class="pf-btn">
+                        <i class="fa-solid fa-share"></i>
+                        <span>Share</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= RIGHT PANEL ================= -->
+
+        <div class="right-panel">
+
+            <div class="rp-title">
+                Birthdays
+            </div>
+
+
+            <div class="bday-box">
+
+                <span class="birthday-icon">
+                    🎂
+                </span>
+
+                <div class="bday-txt">
+
+                    <strong>
+                        Mazhar Hussain
+                    </strong>
+
+                    and
+
+                    <strong>
+                        Harris Sli
+                    </strong>
+
+                    have birthdays today.
+
+                </div>
+
+            </div>
+
+
+            <div class="divider"></div>
+
+
+            <div class="contacts-hd">
+
+                <span class="rp-title">
+                    Contacts
+                </span>
+
+                <div class="contact-icons">
+
+                    <div class="icon-btn">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </div>
+
+                    <div class="icon-btn">
+                        <i class="fa-solid fa-ellipsis"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av meta-contact">
+                    MA
+                    <span class="online"></span>
+                </div>
+                <span class="c-name">Meta AI</span>
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av hafsa-contact">
+                    HH
+                    <span class="online"></span>
+                </div>
+                <span class="c-name">Hafsa Hafsa</span>
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av hamza-contact">
+                    HL
+                </div>
+                <span class="c-name">Hámzâ Lâdlâa</span>
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av hassan-contact">
+                    MH
+                    <span class="online"></span>
+                </div>
+                <span class="c-name">Muhammad Hassan</span>
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av arabic-contact">
+                    سع
+                </div>
+                <span class="c-name">سید عمر الحسنی</span>
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av aisha-contact">
+                    عا
+                    <span class="online"></span>
+                </div>
+                <span class="c-name">عانشه جان</span>
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av ashu-contact">
+                    AM
+                </div>
+                <span class="c-name">AsHu Malik</span>
+            </div>
+
+
+            <div class="c-item">
+                <div class="c-av istutianti-contact">
+                    IH
+                    <span class="online"></span>
+                </div>
+                <span class="c-name">Istutianti Hasrul</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MOBILE NAV -->
+
+    <div class="mob-bottom-nav">
+
+        <div class="mob-tab active">
+            <i class="fa-solid fa-house"></i>
+        </div>
+
+        <div class="mob-tab">
+            <i class="fa-solid fa-circle-play"></i>
+        </div>
+
+        <div class="mob-tab">
+            <i class="fa-solid fa-users-line"></i>
+        </div>
+
+        <div class="mob-tab">
+            <i class="fa-solid fa-gamepad"></i>
+        </div>
+
+        <div class="mob-tab">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
+
